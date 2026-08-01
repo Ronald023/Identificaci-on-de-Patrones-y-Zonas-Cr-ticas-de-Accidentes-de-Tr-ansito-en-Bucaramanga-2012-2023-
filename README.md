@@ -1,2 +1,7 @@
-# Identificaci-on-de-Patrones-y-Zonas-Cr-ticas-de-Accidentes-de-Tr-ansito-en-Bucaramanga-2012-2023-
-T´ITULO: IDENTIFICACI ´ON DE PATRONES Y ZONAS CR´ITICAS DE ACCIDENTES DE TR ´ANSI- TO EN BUCARAMANGA (2012–2023) * AUTOR: RONALD MART´INEZ BUSTOS ** PALABRAS CLAVE: ACCIDENTES DE TRANSITO, AN ´ALISIS ESPACIAL, SERIES DE TIEM- PO, LISA, ACTORES VIALES, BUCARAMANGA. .
+# Identificación de Patrones y Zonas Críticas de Accidentes de Tránsito en Bucaramanga (2012–2023)
+
+**TÍTULO:** IDENTIFICACIÓN DE PATRONES Y ZONAS CRÍTICAS DE ACCIDENTES DE TRÁNSITO EN BUCARAMANGA (2012–2023)
+
+**AUTOR:** Ronald Martínez Bustos
+
+**PALABRAS CLAVE:** Accidentes de tránsito, análisis espacial, series de tiempo, LISA, actores viales, Bucaramanga.
