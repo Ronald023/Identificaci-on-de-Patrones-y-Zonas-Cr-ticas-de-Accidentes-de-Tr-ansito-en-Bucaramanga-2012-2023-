@@ -1,0 +1,9 @@
+"cuadrante_label","n_barrios","total_accidentes","poblacion_total","tasa_promedio"
+"Q1: Prioridad Máxima
+(Alta frec. + Alta tasa)",60,34492,444234,47.5024632777763
+"Q2: Gran Población
+(Alta frec. + Baja tasa)",15,1609,128727,5.37419732293189
+"Q3: Población Pequeña
+(Baja frec. + Alta tasa)",15,237,9023,28.3514400396706
+"Q4: Bajo Riesgo
+(Baja frec. + Baja tasa)",129,860,161070,3.63840704774097

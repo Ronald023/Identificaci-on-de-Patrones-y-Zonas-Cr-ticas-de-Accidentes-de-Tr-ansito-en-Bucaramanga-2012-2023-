@@ -1,0 +1,165 @@
+"BARRIO_LIMPIO","total_accidentes.x","ranking_freq","ranking_tasa","tasa_anual_promedio","poblacion","total_accidentes.y","total","cambio_ranking","tipo","categoria_cambio","destacado"
+"CENTRO",3861,1,5,364.961433756806,8816,3861,3861,-4,"En ambos rankings","Bajó <10 posiciones","Centro (↓)"
+"CABECERA DEL LLANO",2412,2,25,67.2555711704477,29886,2412,2412,-23,"En ambos rankings","Bajó 20-49 posiciones","Cabecera (↓↓)"
+"SAN FRANCISCO",1974,3,19,89.8072828519954,18317,1974,1974,-16,"En ambos rankings","Bajó 10-19 posiciones",NA
+"PROVENZA",1408,4,54,37.6647834274953,31152,1408,1408,-50,"En ambos rankings","Bajó 20-49 posiciones","PROVENZA (↓)"
+"LA CONCORDIA",1376,5,12,126.88576592527,9037,1376,1376,-7,"En ambos rankings","Bajó <10 posiciones",NA
+"SOTOMAYOR",1272,6,21,78.8221296847115,13448,1272,1272,-15,"En ambos rankings","Bajó 10-19 posiciones",NA
+"RIO DE ORO I",1136,7,1,899.018676796455,1053,1136,1136,6,"En ambos rankings","Subió <10 posiciones","Río de Oro I (↑↑)"
+"ANTONIA SANTOS CENTRO",1102,8,62,32.1567803534328,28558,1102,1102,-54,"En ambos rankings","Bajó >50 posiciones","ANTONIA SANTOS CENTRO (↓)"
+"SAN ALONSO",1002,9,67,27.207559465624,30690,1002,1002,-58,"En ambos rankings","Bajó >50 posiciones","SAN ALONSO (↓)"
+"ALARCON",886,10,9,218.830270697491,3374,886,886,1,"En ambos rankings","Subió <10 posiciones",NA
+"REAL DE MINAS",861,11,73,23.4907019381875,30544,861,861,-62,"En ambos rankings","Bajó >50 posiciones","REAL DE MINAS (↓)"
+"MEJORAS PUBLICAS",829,12,59,33.5421117369068,20596,829,829,-47,"En ambos rankings","Bajó 20-49 posiciones","MEJORAS PUBLICAS (↓)"
+"COMUNEROS",821,13,33,60.4761483838652,11313,821,821,-20,"En ambos rankings","Bajó 10-19 posiciones",NA
+"RICAURTE",819,14,7,223.112128146453,3059,819,819,7,"En ambos rankings","Subió <10 posiciones",NA
+"DIAMANTE II",781,15,64,30.3701975423861,21430,781,781,-49,"En ambos rankings","Bajó 20-49 posiciones","DIAMANTE II (↓)"
+"CONUCOS",716,16,10,182.466870540265,3270,716,716,6,"En ambos rankings","Subió <10 posiciones",NA
+"LA AURORA",716,17,17,106.738223017293,5590,716,716,0,"En ambos rankings","Sin cambio",NA
+"PUERTA DEL SOL",616,18,2,547.26368159204,938,616,616,16,"En ambos rankings","Subió 10-19 posiciones","Puerta del Sol (↑↑)"
+"CAMPO HERMOSO",584,19,50,38.6458085179597,12593,584,584,-31,"En ambos rankings","Bajó 20-49 posiciones","CAMPO HERMOSO (↓)"
+"EL TEJAR",582,20,77,21.8665464382326,22180,582,582,-57,"En ambos rankings","Bajó >50 posiciones","EL TEJAR (↓)"
+"NUEVO SOTOMAYOR",564,21,24,69.1786870768325,6794,564,564,-3,"En ambos rankings","Bajó <10 posiciones",NA
+"GARCIA ROVIRA",544,22,13,123.861566484517,3660,544,544,9,"En ambos rankings","Subió <10 posiciones",NA
+"ALFONSO LOPEZ",531,23,42,50.6408789196613,8738,531,531,-19,"En ambos rankings","Bajó 10-19 posiciones",NA
+"EL PRADO",517,24,56,36.3449749732861,11854,517,517,-32,"En ambos rankings","Bajó 20-49 posiciones","EL PRADO (↓)"
+"BOLARQUI",483,25,32,60.4899308686504,6654,483,483,-7,"En ambos rankings","Bajó <10 posiciones",NA
+"MUTIS",477,26,78,21.382463690156,18590,477,477,-52,"En ambos rankings","Bajó >50 posiciones","MUTIS (↓)"
+"GIRARDOT",451,27,55,36.5881360332295,10272,451,451,-28,"En ambos rankings","Bajó 20-49 posiciones",NA
+"NORTE BAJO",397,28,8,219.822812846069,1505,397,397,20,"En ambos rankings","Subió 20-49 posiciones",NA
+"ANTONIA SANTOS SUR",365,29,3,378.787878787879,803,365,365,26,"En ambos rankings","Subió 20-49 posiciones",NA
+"BOLIVAR",360,30,58,34.6981263011797,9432,360,360,-28,"En ambos rankings","Bajó 20-49 posiciones",NA
+"BUCARAMANGA",357,31,38,56.0474755086662,5308,357,357,-7,"En ambos rankings","Bajó <10 posiciones",NA
+"UNIVERSIDAD",347,32,36,56.6882310658041,5101,347,347,-4,"En ambos rankings","Bajó <10 posiciones",NA
+"ALVAREZ",319,33,84,19.6942756951647,13498,319,319,-51,"En ambos rankings","Bajó >50 posiciones","ALVAREZ (↓)"
+"SAN RAFAEL",318,34,14,122.798887859129,2158,318,318,20,"En ambos rankings","Subió 20-49 posiciones",NA
+"KENNEDY",315,35,44,45.4152249134948,5780,315,315,-9,"En ambos rankings","Bajó <10 posiciones",NA
+"GAITAN",290,36,48,42.6219870664315,5670,290,290,-12,"En ambos rankings","Bajó 10-19 posiciones",NA
+"LA SALLE",276,37,6,233.502538071066,985,276,276,31,"En ambos rankings","Subió 20-49 posiciones","LA SALLE (↑)"
+"LA PEDREGOSA",273,38,4,371.125611745514,613,273,273,34,"En ambos rankings","Subió 20-49 posiciones","LA PEDREGOSA (↑)"
+"CHAPINERO",266,39,20,79.0537327627199,2804,266,266,19,"En ambos rankings","Subió 10-19 posiciones",NA
+"LA CEIBA",255,40,26,64.9053145998778,3274,255,255,14,"En ambos rankings","Subió 10-19 posiciones",NA
+"SAN MIGUEL",252,41,47,44.8334756618275,4684,252,252,-6,"En ambos rankings","Bajó <10 posiciones",NA
+"MORRORICO",242,42,40,52.8199755543915,3818,242,242,2,"En ambos rankings","Subió <10 posiciones",NA
+"CAFE MADRID",240,43,79,21.0150257434065,9517,240,240,-36,"En ambos rankings","Bajó 20-49 posiciones","CAFE MADRID (↓)"
+"COLORADOS",197,44,60,32.7677977378576,5010,197,197,-16,"En ambos rankings","Bajó 10-19 posiciones",NA
+"ASTURIAS",196,45,11,153.364632237872,1065,196,196,34,"En ambos rankings","Subió 20-49 posiciones","ASTURIAS (↑)"
+"LA VICTORIA",190,46,70,25.06464038837,6317,190,190,-24,"En ambos rankings","Bajó 20-49 posiciones",NA
+"LAGOS DEL CACIQUE",185,47,97,16.0089996538595,9630,185,185,-50,"En ambos rankings","Bajó 20-49 posiciones","LAGOS DEL CACIQUE (↓)"
+"CHORRERAS DE DON JUAN",177,48,46,44.969512195122,3280,177,177,2,"En ambos rankings","Subió <10 posiciones",NA
+"QUINTADANIA",176,49,15,116.772823779193,1256,176,176,34,"En ambos rankings","Subió 20-49 posiciones","QUINTADANIA (↑)"
+"EL ROCIO",168,50,66,28.5132382892057,4910,168,168,-16,"En ambos rankings","Bajó 10-19 posiciones",NA
+"MODELO",159,51,37,56.167867740568,2359,159,159,14,"En ambos rankings","Subió 10-19 posiciones",NA
+"GRANADA",142,52,28,63.7228504756776,1857,142,142,24,"En ambos rankings","Subió 20-49 posiciones",NA
+"VILLAS DE SAN IGNACIO",142,53,137,7.3476146124392,16105,142,142,-84,"En ambos rankings","Bajó >50 posiciones","VILLAS DE SAN IGNACIO (↓)"
+"VILLA MERCEDES",136,54,18,91.3978494623656,1240,136,136,36,"En ambos rankings","Subió 20-49 posiciones","VILLA MERCEDES (↑)"
+"TERRAZAS",133,55,53,37.9978286955031,3182,133,133,2,"En ambos rankings","Subió <10 posiciones",NA
+"EL PORVENIR",132,56,142,6.34151965871094,17346,132,132,-86,"En ambos rankings","Bajó >50 posiciones","EL PORVENIR (↓)"
+"COLSEGUROS NORTE",120,57,27,63.9795265515035,1563,120,120,30,"En ambos rankings","Subió 20-49 posiciones","COLSEGUROS NORTE (↑)"
+"MUTUALIDAD",118,58,75,22.1821189563125,4433,118,118,-17,"En ambos rankings","Bajó 10-19 posiciones",NA
+"QUINTA ESTRELLA",118,59,45,45.1070336391437,2180,118,118,14,"En ambos rankings","Subió 10-19 posiciones",NA
+"DIAMANTE I",113,60,39,55.7529109926978,1689,113,113,21,"En ambos rankings","Subió 20-49 posiciones",NA
+"FONTANA",111,61,121,10.9988109393579,8410,111,111,-60,"En ambos rankings","Bajó >50 posiciones","FONTANA (↓)"
+"LA JOYA",104,62,110,12.8129312044155,6764,104,104,-48,"En ambos rankings","Bajó 20-49 posiciones","LA JOYA (↓)"
+"CIUDAD VENECIA",103,63,49,39.6458814472671,2598,103,103,14,"En ambos rankings","Subió 10-19 posiciones",NA
+"SAN LUIS",103,64,81,19.8688271604938,4320,103,103,-17,"En ambos rankings","Bajó 10-19 posiciones",NA
+"AFRICA",93,65,30,63.162184189079,1227,93,93,35,"En ambos rankings","Subió 20-49 posiciones","AFRICA (↑)"
+"LA FLORESTA",93,66,113,12.6468668407311,6128,93,93,-47,"En ambos rankings","Bajó 20-49 posiciones","LA FLORESTA (↓)"
+"SAN MARTIN",93,67,82,19.8667008459369,3901,93,93,-15,"En ambos rankings","Bajó 10-19 posiciones",NA
+"JARDINES DE COAVICONSA",84,68,144,6.13165540096647,12454,84,84,-76,"En ambos rankings","Bajó >50 posiciones","JARDINES DE COAVICONSA (↓)"
+"ESTORAQUES",73,70,155,4.02549850008823,15112,73,73,-85,"En ambos rankings","Bajó >50 posiciones","ESTORAQUES (↓)"
+"LOS PINOS",67,71,132,8.25448452592154,6764,67,67,-61,"En ambos rankings","Bajó >50 posiciones","LOS PINOS (↓)"
+"REGADEROS NORTE",65,72,83,19.7760739929415,2739,65,65,-11,"En ambos rankings","Bajó 10-19 posiciones",NA
+"JUAN XXIII",64,73,35,57.3476702508961,930,64,64,38,"En ambos rankings","Subió 20-49 posiciones","JUAN XXIII (↑)"
+"VILLA ROSA",64,74,135,7.55322664400699,7061,64,64,-61,"En ambos rankings","Bajó >50 posiciones","VILLA ROSA (↓)"
+"OLAS II",62,75,34,58.1831831831832,888,62,62,41,"En ambos rankings","Subió 20-49 posiciones","OLAS II (↑)"
+"SAN GERARDO",61,76,80,20.9535586699643,2426,61,61,-4,"En ambos rankings","Bajó <10 posiciones",NA
+"SANTANDER",57,77,88,18.5794843378207,2789,57,57,-11,"En ambos rankings","Bajó 10-19 posiciones",NA
+"NUEVA GRANADA",52,78,41,51.7104216388226,838,52,52,37,"En ambos rankings","Subió 20-49 posiciones","NUEVA GRANADA (↑)"
+"DANGOND",51,79,124,10.5774016923843,4018,51,51,-45,"En ambos rankings","Bajó 20-49 posiciones","DANGOND (↓)"
+"MONTERREDONDO",50,80,157,3.90234765234765,11648,50,50,-77,"En ambos rankings","Bajó >50 posiciones","MONTERREDONDO (↓)"
+"PAN DE AZUCAR",46,81,125,10.3102026178949,3718,46,46,-44,"En ambos rankings","Bajó 20-49 posiciones","PAN DE AZUCAR (↓)"
+"TOLEDO PLATA",46,82,95,16.5550996904916,2526,46,46,-13,"En ambos rankings","Bajó 10-19 posiciones",NA
+"MIRAFLORES",45,83,152,4.18893005417683,9766,45,45,-69,"En ambos rankings","Bajó >50 posiciones","MIRAFLORES (↓)"
+"LA JUVENTUD",39,86,72,23.8970588235294,1632,39,39,14,"En ambos rankings","Subió 10-19 posiciones",NA
+"ALBANIA",36,87,129,9.17758629480447,3566,36,36,-42,"En ambos rankings","Bajó 20-49 posiciones","ALBANIA (↓)"
+"ANTIGUO CAMPESTRE",35,88,76,21.9959778783308,1768,35,35,12,"En ambos rankings","Subió 10-19 posiciones",NA
+"LA INDEPENDENCIA",33,89,139,6.81367690782953,4036,33,33,-50,"En ambos rankings","Bajó 20-49 posiciones","LA INDEPENDENCIA (↓)"
+"VILLA DIAMANTE",33,90,90,18.4532796510653,1987,33,33,0,"En ambos rankings","Sin cambio",NA
+"LA FERIA",31,92,127,9.99355254674404,3102,31,31,-35,"En ambos rankings","Bajó 20-49 posiciones","LA FERIA (↓)"
+"BUENAVISTA",29,93,101,15.2856841661396,2108,29,29,-8,"En ambos rankings","Bajó <10 posiciones",NA
+"EL JARDIN",29,94,29,63.5964912280702,456,29,29,65,"En ambos rankings","Subió >50 posiciones","EL JARDIN (↑)"
+"LIMONCITO",26,95,96,16.0791589363018,1470,26,26,-1,"En ambos rankings","Bajó <10 posiciones",NA
+"BALCONCITOS",25,96,51,38.2029339853301,818,25,25,45,"En ambos rankings","Subió 20-49 posiciones","BALCONCITOS (↑)"
+"MANUELA BELTRAN",24,98,161,2.26376653021185,9638,24,24,-63,"En ambos rankings","Bajó >50 posiciones","MANUELA BELTRAN (↓)"
+"LA LIBERTAD",23,99,61,32.3033707865169,712,23,23,38,"En ambos rankings","Subió 20-49 posiciones","LA LIBERTAD (↑)"
+"BUENOS AIRES",22,100,163,1.88066336125833,11698,22,22,-63,"En ambos rankings","Bajó >50 posiciones","BUENOS AIRES (↓)"
+"MANZANARES",22,101,138,7.21216889588251,2542,22,22,-37,"En ambos rankings","Bajó 20-49 posiciones","MANZANARES (↓)"
+"BOSCONIA",21,102,16,108.247422680412,194,21,21,86,"En ambos rankings","Subió >50 posiciones","BOSCONIA (↑)"
+"MARIA PAZ",21,103,148,4.52099031216362,4645,21,21,-45,"En ambos rankings","Bajó 20-49 posiciones","MARIA PAZ (↓)"
+"TEJAR NORTE",21,104,89,18.4859154929577,1136,21,21,15,"En ambos rankings","Subió 10-19 posiciones",NA
+"VILLA HELENA II",21,105,63,32.0512820512821,936,21,21,42,"En ambos rankings","Subió 20-49 posiciones","VILLA HELENA II (↑)"
+"ESPERANZA II",20,106,119,11.101243339254,2252,20,20,-13,"En ambos rankings","Bajó 10-19 posiciones",NA
+"LOS ANGELES",20,107,106,14.5011600928074,1724,20,20,1,"En ambos rankings","Subió <10 posiciones",NA
+"ALTOS DEL PROGRESO",19,108,98,16.0067396798652,1187,19,19,10,"En ambos rankings","Subió 10-19 posiciones",NA
+"QUEBRADA LA IGLESIA",19,109,92,17.9160773220179,1515,19,19,17,"En ambos rankings","Subió 10-19 posiciones",NA
+"PABLO VI",18,110,116,11.8670886075949,1896,18,18,-6,"En ambos rankings","Bajó <10 posiciones",NA
+"PRADOS DEL MUTIS",18,111,140,6.73652694610778,3340,18,18,-29,"En ambos rankings","Bajó 20-49 posiciones",NA
+"SAN CRISTOBAL",18,112,71,24.8687482730036,1034,18,18,41,"En ambos rankings","Subió 20-49 posiciones","SAN CRISTOBAL (↑)"
+"CLAVERIANO",17,113,107,14.498933901919,1675,17,17,6,"En ambos rankings","Subió <10 posiciones",NA
+"LOS GUAYACANES",17,114,23,69.3877551020408,350,17,17,91,"En ambos rankings","Subió >50 posiciones","LOS GUAYACANES (↑)"
+"MALPASO",16,115,105,14.6627565982405,992,16,16,10,"En ambos rankings","Subió 10-19 posiciones",NA
+"CRISTAL ALTO",15,116,156,3.92464678178964,3822,15,15,-40,"En ambos rankings","Bajó 20-49 posiciones","CRISTAL ALTO (↓)"
+"ESPERANZA I",15,117,104,14.6943573667712,928,15,15,13,"En ambos rankings","Subió 10-19 posiciones",NA
+"MIRAMAR",15,118,74,22.2518914107699,749,15,15,44,"En ambos rankings","Subió 20-49 posiciones","MIRAMAR (↑)"
+"CANELOS",14,119,131,8.30564784053156,2107,14,14,-12,"En ambos rankings","Bajó 10-19 posiciones",NA
+"DELICIAS ALTAS",14,120,147,5.09461426491994,3435,14,14,-27,"En ambos rankings","Bajó 20-49 posiciones",NA
+"MINUTO DE DIOS",14,121,130,8.61803631886735,1805,14,14,-9,"En ambos rankings","Bajó <10 posiciones",NA
+"VILLA INES",14,122,128,9.88910079819171,1573,14,14,-6,"En ambos rankings","Bajó <10 posiciones",NA
+"LOS HEROES",13,123,149,4.45816186556927,3240,13,13,-26,"En ambos rankings","Bajó 20-49 posiciones",NA
+"BOSQUE NORTE",12,125,122,10.911074740862,1222,12,12,3,"En ambos rankings","Subió <10 posiciones",NA
+"CANDILES",11,126,123,10.6465350367789,1476,11,11,3,"En ambos rankings","Subió <10 posiciones",NA
+"MERCEDES",11,127,158,3.30528846153846,4160,11,11,-31,"En ambos rankings","Bajó 20-49 posiciones","MERCEDES (↓)"
+"ROBLES",11,128,69,26.8161872257435,586,11,11,59,"En ambos rankings","Subió >50 posiciones","ROBLES (↑)"
+"SAUCES",11,129,109,12.892639474918,948,11,11,20,"En ambos rankings","Subió 20-49 posiciones",NA
+"ALTOS DEL CACIQUE",10,130,126,10.088781275222,1652,10,10,4,"En ambos rankings","Subió <10 posiciones",NA
+"HACIENDA SAN JUAN",10,131,153,4.1037426132633,3046,10,10,-22,"En ambos rankings","Bajó 20-49 posiciones",NA
+"NAPOLES",10,132,112,12.6742712294043,1315,10,10,20,"En ambos rankings","Subió 20-49 posiciones",NA
+"BRISAS DEL MUTIS",9,133,164,1.82038834951456,8240,9,9,-31,"En ambos rankings","Bajó 20-49 posiciones","BRISAS DEL MUTIS (↓)"
+"ESPERANZA III",9,134,133,8.1374321880651,1580,9,9,1,"En ambos rankings","Subió <10 posiciones",NA
+"VILLA ALICIA",9,135,120,11.0078277886497,1168,9,9,15,"En ambos rankings","Subió 10-19 posiciones",NA
+"LAS HAMACAS",8,136,103,14.8312940304042,899,8,8,33,"En ambos rankings","Subió 20-49 posiciones","LAS HAMACAS (↑)"
+"SANTA MARIA",7,138,87,18.6666666666667,750,7,7,51,"En ambos rankings","Subió >50 posiciones","SANTA MARIA (↑)"
+"13 DE JUNIO",6,139,65,29.2682926829268,410,6,6,74,"En ambos rankings","Subió >50 posiciones","13 DE JUNIO (↑)"
+"QUEBRADA LA IGLESIA I",6,140,43,49.6688741721854,302,6,6,97,"En ambos rankings","Subió >50 posiciones","QUEBRADA LA IGLESIA I (↑)"
+"SAN PEDRO CLAVER",6,141,115,12.3711340206186,970,6,6,26,"En ambos rankings","Subió 20-49 posiciones",NA
+"VEGAS DE MORRORICO",6,142,108,13.3630289532294,898,6,6,34,"En ambos rankings","Subió 20-49 posiciones","VEGAS DE MORRORICO (↑)"
+"23 DE JUNIO",5,143,145,6.09756097560976,2050,5,5,-2,"En ambos rankings","Bajó <10 posiciones",NA
+"VILLA SARA",5,144,94,16.8463611859838,742,5,5,50,"En ambos rankings","Subió >50 posiciones","VILLA SARA (↑)"
+"ASOPOFAVI",4,145,143,6.21310966138552,2146,4,4,2,"En ambos rankings","Subió <10 posiciones",NA
+"OLAS BAJAS",4,146,118,11.2517580872011,1185,4,4,28,"En ambos rankings","Subió 20-49 posiciones",NA
+"QUINTA BRIGADA",4,148,150,4.43557329784875,3006,4,4,-2,"En ambos rankings","Bajó <10 posiciones",NA
+"20 DE JULIO",3,150,57,35.2941176470588,425,3,3,93,"En ambos rankings","Subió >50 posiciones","20 DE JULIO (↑)"
+"BETANIA",3,151,146,6.00961538461539,1664,3,3,5,"En ambos rankings","Subió <10 posiciones",NA
+"DON BOSCO",3,152,99,15.3846153846154,975,3,3,53,"En ambos rankings","Subió >50 posiciones","DON BOSCO (↑)"
+"LOS CEDROS",3,153,22,71.4285714285714,210,3,3,131,"En ambos rankings","Subió >50 posiciones","LOS CEDROS (↑)"
+"VILLA MARIA I",3,155,31,63.0252100840336,238,3,3,124,"En ambos rankings","Subió >50 posiciones","VILLA MARIA I (↑)"
+"ALTOS DEL JARDIN",2,156,68,26.8817204301075,372,2,2,88,"En ambos rankings","Subió >50 posiciones","ALTOS DEL JARDIN (↑)"
+"CANDADO",2,157,117,11.8483412322275,844,2,2,40,"En ambos rankings","Subió 20-49 posiciones","CANDADO (↑)"
+"GRANJAS DE PROVENZA",2,158,162,2.11237853823405,9468,2,2,-4,"En ambos rankings","Bajó <10 posiciones",NA
+"PIO XII",2,160,114,12.6182965299685,1585,2,2,46,"En ambos rankings","Subió 20-49 posiciones","PIO XII (↑)"
+"VENADO DE ORO",2,162,134,8.13008130081301,1230,2,2,28,"En ambos rankings","Subió 20-49 posiciones",NA
+"ALTOS DEL KENNEDY",1,163,86,18.9035916824197,529,1,1,77,"En ambos rankings","Subió >50 posiciones","ALTOS DEL KENNEDY (↑)"
+"ALTOS DEL LAGO",1,164,151,4.25170068027211,2352,1,1,13,"En ambos rankings","Subió 10-19 posiciones",NA
+"BALCONES DEL KENNEDY",1,165,136,7.49625187406297,1334,1,1,29,"En ambos rankings","Subió 20-49 posiciones",NA
+"CRISTAL BAJO",1,166,154,4.08997955010225,2445,1,1,12,"En ambos rankings","Subió 10-19 posiciones",NA
+"EL DIVISO",1,167,160,2.32126276694522,4308,1,1,7,"En ambos rankings","Subió <10 posiciones",NA
+"EL PABLON",1,168,91,18.348623853211,545,1,1,77,"En ambos rankings","Subió >50 posiciones","EL PABLON (↑)"
+"EL PLAN",1,169,102,15.0602409638554,664,1,1,67,"En ambos rankings","Subió >50 posiciones","EL PLAN (↑)"
+"GALAN",1,170,159,2.91375291375291,3432,1,1,11,"En ambos rankings","Subió 10-19 posiciones",NA
+"MIRADORES DEL KENNEDY",1,172,85,19.6463654223969,509,1,1,87,"En ambos rankings","Subió >50 posiciones","MIRADORES DEL KENNEDY (↑)"
+"OMAGA I",1,173,52,38.1679389312977,262,1,1,121,"En ambos rankings","Subió >50 posiciones","OMAGA I (↑)"
+"OMAGA II",1,174,111,12.7877237851662,782,1,1,63,"En ambos rankings","Subió >50 posiciones","OMAGA II (↑)"
+"PORTO FINO",1,175,93,17.1821305841924,582,1,1,82,"En ambos rankings","Subió >50 posiciones","PORTO FINO (↑)"
+"PUERTO RICO",1,176,100,15.2905198776758,654,1,1,76,"En ambos rankings","Subió >50 posiciones","PUERTO RICO (↑)"
+"SAN EXPEDITO",1,178,141,6.39386189258312,1564,1,1,37,"En ambos rankings","Subió 20-49 posiciones","SAN EXPEDITO (↑)"
